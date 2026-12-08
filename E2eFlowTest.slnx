@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/E2eFlowTest/E2eFlowTest.csproj" />
+  <Project Path="test/E2eFlowTest.Tests/E2eFlowTest.Tests.csproj" />
+  <Project Path="aot/E2eFlowTest.AotProbe/E2eFlowTest.AotProbe.csproj" />
+</Solution>

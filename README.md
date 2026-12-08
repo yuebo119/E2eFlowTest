@@ -1,17 +1,17 @@
-# TemplateProject
+# E2eFlowTest
 
 一句话说明这个库解决什么问题，面向谁。
 
 ## 安装
 
 ```bash
-dotnet add package TemplateProject
+dotnet add package E2eFlowTest
 ```
 
 ## 用法
 
 ```csharp
-using TemplateProject;
+using E2eFlowTest;
 
 var text = Greeter.Greet("世界");
 ```
@@ -20,7 +20,7 @@ var text = Greeter.Greet("世界");
 
 ```bash
 dotnet build -c Release -warnaserror
-dotnet run --project test/TemplateProject.Tests -c Release
+dotnet run --project test/E2eFlowTest.Tests -c Release
 ```
 
 要求 .NET SDK 11.0.100 或同 feature band 的补丁版（见 `global.json`）。

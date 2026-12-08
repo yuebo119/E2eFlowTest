@@ -9,6 +9,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\TemplateProject\TemplateProject.csproj" />
+    <ProjectReference Include="..\..\src\E2eFlowTest\E2eFlowTest.csproj" />
   </ItemGroup>
 </Project>

@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <RootNamespace>TemplateProject</RootNamespace>
-    <Description>TemplateProject 库</Description>
+    <RootNamespace>E2eFlowTest</RootNamespace>
+    <Description>E2eFlowTest 库</Description>
     <PackageTags>dotnet;csharp;library</PackageTags>
   </PropertyGroup>
 

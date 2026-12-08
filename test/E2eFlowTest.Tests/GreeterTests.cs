@@ -1,7 +1,7 @@
 using TUnit.Assertions;
 using TUnit.Core;
 
-namespace TemplateProject.Tests;
+namespace E2eFlowTest.Tests;
 
 public class GreeterTests
 {

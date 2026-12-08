@@ -1,12 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <RootNamespace>TemplateProject.Tests</RootNamespace>
-    <AssemblyName>TemplateProject.Tests</AssemblyName>
+    <RootNamespace>E2eFlowTest.Tests</RootNamespace>
+    <AssemblyName>E2eFlowTest.Tests</AssemblyName>
     <OutputType>Exe</OutputType>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\TemplateProject\TemplateProject.csproj" />
+    <ProjectReference Include="..\..\src\E2eFlowTest\E2eFlowTest.csproj" />
   </ItemGroup>
 
   <ItemGroup>
